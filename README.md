@@ -1,29 +1,19 @@
-# Welcome to your Lovable project
+# Polyclinique Solumed
 
-This project was built with [Lovable](https://lovable.dev).
+Site bilingue de la Polyclinique Solumed à Yaoundé, importé depuis :
+https://github.com/mejiomerveille/polyclinique-solumed-website
 
-## Build with Lovable
-
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Développement
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
 ```
 
-## Built with
+## Vérifications
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```sh
+bun run test
+```
+
+Les demandes de rendez-vous et les messages de contact sont enregistrés dans Lovable Cloud. Chaque envoi déclenche une notification au propriétaire du projet, à son adresse de connexion Lovable.
