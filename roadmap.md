@@ -1,8 +1,7 @@
-# Import du site Polyclinique Solumed
+# Contenu du PDG — 29 unités de soins
 
-- [x] Importer toutes les pages, images et données statiques depuis GitHub.
-- [x] Vérifier la compilation et les tests du site importé.
-- [x] Vérifier l’accueil, la navigation, les images et le changement de langue dans l’aperçu.
-- [x] Contrôler les principales pages sur ordinateur et téléphone.
-- [x] Enregistrer les rendez-vous et messages dans Lovable Cloud avec notification au propriétaire.
-- [x] Vérifier les deux formulaires et supprimer les entrées de test.
+- [x] Importer et vérifier le site GitHub, les formulaires et leurs notifications.
+- [ ] Structurer les 29 unités en six familles, avec les textes français et anglais des deux PDF.
+- [ ] Créer un annuaire élégant et une fiche complète pour chaque unité.
+- [ ] Synchroniser l’accueil, les choix de rendez-vous, les coordonnées et les mentions à confirmer.
+- [ ] Ajouter les tests du catalogue et vérifier les pages en français, en anglais et sur téléphone.
