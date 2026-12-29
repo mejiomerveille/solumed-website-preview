@@ -107,7 +107,7 @@ function Page() {
           <h1 className="mt-4 max-w-2xl font-display text-4xl md:text-6xl">{t(sp.name)}</h1>
           <p className="mt-4 max-w-xl text-xl">{t(sp.tagline)}</p>
           <p className="mt-3 max-w-xl text-navy-foreground/80">{t(sp.intro)}</p>
-          {detail && (
+          {detail?.definition && (
             <div className="mt-8 max-w-2xl space-y-4">
               <div className="rounded-2xl border-l-4 border-gold bg-navy-foreground/10 p-5 backdrop-blur-sm">
                 <h2 className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-gold">
@@ -151,9 +151,9 @@ function Page() {
       {detail ? (
         <div className="mx-auto max-w-7xl space-y-8 px-6 py-16 lg:py-20">
           {/* Définition */}
-          <SectionCard id="definition" eyebrow={t("De quoi s'agit-il ?", "What is it?")} title={t("Définition", "Definition")}>
+          {detail.definition && <SectionCard id="definition" eyebrow={t("De quoi s'agit-il ?", "What is it?")} title={t("Définition", "Definition")}>
             <p className="text-lg leading-relaxed text-foreground">{t(detail.definition)}</p>
-          </SectionCard>
+          </SectionCard>}
 
           {/* Quand consulter + bénéfices */}
           <div className="grid gap-8 lg:grid-cols-2">
@@ -183,7 +183,7 @@ function Page() {
           {/* Prestations + infos pratiques */}
           <div className="grid gap-8 lg:grid-cols-2">
             <SectionCard id="prestations" eyebrow={t("Prestations", "Services")} title={t("Nos prestations en", "Our services in") + " " + t(sp.name)}>
-              <CheckList items={sp.prestations.map((p) => ({ fr: pick(p.text, "fr"), en: pick(p.text, "en") }))} />
+              <CheckList items={detail.conditions} />
             </SectionCard>
             <SectionCard id="infos" eyebrow={t("Bon à savoir", "Good to know")} title={t("Informations pratiques", "Practical information")}>
               <CheckList items={detail.practical} />
@@ -224,15 +224,13 @@ function Page() {
         /* Repli : fiches encore sans détail → layout simple historique */
         <section className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-2 lg:py-24">
           <div className="rounded-2xl border bg-card p-6 shadow-luxe sm:p-8">
-            <h2 className="font-display text-3xl text-navy">{t("Nos prestations en", "Our services in")} {t(sp.name)}</h2>
-            <CheckList items={sp.prestations.map((p) => ({ fr: pick(p.text, "fr"), en: pick(p.text, "en") }))} />
+            <h2 className="font-display text-3xl text-navy">{t(sp.name)}</h2>
+            <p className="mt-4 leading-relaxed text-muted-foreground">{t(sp.intro)}</p>
           </div>
-          {sp.examens.length > 0 && (
-            <div className="rounded-2xl bg-navy-deep p-6 text-navy-foreground sm:p-8">
-              <h2 className="font-display text-3xl">{t("Examens réalisables", "Available tests")}</h2>
-              <CheckList items={sp.examens.map((e) => ({ fr: pick(e, "fr"), en: pick(e, "en") }))} dark icon="scope" />
-            </div>
-          )}
+          <div className="rounded-2xl bg-navy-deep p-6 text-navy-foreground sm:p-8">
+            <h2 className="font-display text-3xl">{t("Besoin d’être orienté ?", "Need guidance?")}</h2>
+            <p className="mt-4 text-navy-foreground/80">{t("Notre accueil vous guide vers l’unité adaptée.", "Our reception team will guide you to the right unit.")}</p>
+          </div>
         </section>
       )}
 
