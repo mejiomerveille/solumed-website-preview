@@ -17,7 +17,7 @@ const faqs: [string, string][] = [
   ["Comment prendre un rendez-vous ?", "How do I book an appointment?"],
   ["Acceptez-vous les assurances ?", "Do you accept insurance?"],
   ["Quels sont vos horaires ?", "What are your opening hours?"],
-  ["Les vaccinations sont-elles vraiment gratuites ?", "Are vaccinations really free?"],
+  ["Comment connaître les jours de vaccination ?", "How can I find out the vaccination days?"],
   ["Comment s'y rendre depuis le centre-ville ?", "How do I get there from the city centre?"],
 ];
 
@@ -95,8 +95,8 @@ export function ContactPage() {
             <h3 className="text-lg font-bold text-navy">{t("Nos coordonnées", "Our contact details")}</h3>
             <ul className="mt-5 space-y-5 text-sm">
               <Info icon={MapPin} title={t("Adresse", "Address")}>Carrefour TKC, Entrée Prodige, 100m du pouvoir, Biyem-Assi, Yaoundé</Info>
-              <Info icon={Phone} title={t("Téléphone", "Phone")}>+237 652 487 154<br />+237 686 204 678</Info>
-              <Info icon={MessageCircle} title="WhatsApp">+237 686 204 678</Info>
+              <Info icon={Phone} title={t("Téléphone", "Phone")}>+237 652 467 154<br />+237 686 720 678</Info>
+              <Info icon={MessageCircle} title="WhatsApp">+237 686 720 678</Info>
               <Info icon={Clock} title={t("Horaires", "Opening hours")}>{t("Urgences 24h/24", "Emergencies 24/7")}<br />{t("Consultations 7h–20h", "Consultations 7am–8pm")}</Info>
               <Info icon={Siren} title={t("Services urgents (24h/24)", "Emergency services (24/7)")}>
                 <ul className="mt-1 space-y-1">
@@ -177,7 +177,7 @@ export function ContactPage() {
               <summary className="flex cursor-pointer list-none items-center justify-between text-sm font-medium text-navy">
                 <span><span className="mr-3 font-bold">{i + 1}</span>{t(fr, en)}</span><Plus className="h-4 w-4 transition group-open:rotate-45" />
               </summary>
-              <p className="mt-2 pl-6 text-sm text-muted-foreground">{t("Contactez notre accueil au +237 652 487 154 ou par WhatsApp pour plus d'informations.", "Contact our reception on +237 652 487 154 or via WhatsApp for more information.")}</p>
+              <p className="mt-2 pl-6 text-sm text-muted-foreground">{t("Contactez notre accueil au +237 652 467 154 ou par WhatsApp pour plus d'informations.", "Contact our reception on +237 652 467 154 or via WhatsApp for more information.")}</p>
             </details>
           ))}
         </div>
