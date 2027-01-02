@@ -59,6 +59,7 @@
   --color-navy: var(--navy);
   --color-navy-foreground: var(--navy-foreground);
   --color-brand-green: var(--brand-green);
+  --color-brand-green-light: var(--brand-green-light);
   --color-green-soft: var(--green-soft);
   --color-blue-soft: var(--blue-soft);
   --color-soft-blue: var(--soft-blue);
@@ -81,6 +82,7 @@
   --navy: oklch(0.32 0.11 260);
   --navy-foreground: oklch(0.98 0.005 250);
   --brand-green: oklch(0.5 0.14 150);
+  --brand-green-light: oklch(0.72 0.16 150);
   --green-soft: oklch(0.95 0.04 150);
   --blue-soft: oklch(0.95 0.03 250);
   --soft-blue: oklch(0.96 0.02 250);

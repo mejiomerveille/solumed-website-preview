@@ -85,7 +85,7 @@ function Page() {
         <div className="absolute inset-0 -z-10 bg-navy-deep/80 lg:bg-linear-to-r lg:from-navy-deep lg:via-navy-deep/90 lg:to-navy-deep/35" />
         <div className="mx-auto max-w-7xl px-6 py-16 lg:py-24">
           <Link to="/specialites" className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold"><ArrowLeft className="size-4" />{t("Les 29 unités de soins", "The 29 care units")}</Link>
-          <p className="mt-8 text-sm font-semibold text-brand-green">{t(family.name)}</p>
+          <p className="mt-8 text-sm font-semibold text-brand-green-light">{t(family.name)}</p>
           <h1 className="mt-3 max-w-3xl font-display text-4xl leading-tight md:text-6xl">{t(sp.name)}</h1>
           <p className="mt-5 max-w-2xl text-xl font-medium">{t(sp.tagline)}</p>
           <p className="mt-3 max-w-2xl leading-relaxed text-navy-foreground/80">{t(sp.intro)}</p>
